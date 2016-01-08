@@ -10,7 +10,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Distributed Training with SSP by Xing's group](http://arxiv.org/pdf/1512.02728v1.pdf)
 ##* Linear Model
 
-
+FTRL: Follow the Regularizered Leader: (http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/37013.pdf)
+VL-BFGS: Vector-free LBFGS (http://papers.nips.cc/paper/5333-large-scale-l-bfgs-using-mapreduce.pdf)
 ##* Others
 [Bayesian Program Learning](http://www.sciencemag.org/content/350/6266/1332.full.pdf)
 
