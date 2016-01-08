@@ -7,6 +7,10 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [Deep Compression](http://arxiv.org/pdf/1512.03385v1.pdf)
 
+[Clipping & Regularizer to alleviate gradient exploding & vanishing](http://jmlr.org/proceedings/papers/v28/pascanu13.pdf)
+
+[Batch Normalization](http://arxiv.org/pdf/1502.03167v3.pdf)
+
 [Distributed Training with SSP by Xing's group](http://arxiv.org/pdf/1512.02728v1.pdf)
 ##* Linear Model
 
