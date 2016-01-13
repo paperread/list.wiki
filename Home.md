@@ -19,6 +19,10 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [FTRL: Follow the Regularizered Leader] (http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/37013.pdf)
 
 [VL-BFGS: Vector-free LBFGS](http://papers.nips.cc/paper/5333-large-scale-l-bfgs-using-mapreduce.pdf)
+
+##* Recommendation
+[An extensive study by Xavier](http://www.slideshare.net/xamat/recommender-systems-machine-learning-summer-school-2014-cmu)
+
 ##* Others
 [Bayesian Program Learning](http://www.sciencemag.org/content/350/6266/1332.full.pdf)
 
