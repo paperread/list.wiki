@@ -16,7 +16,7 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Deep Compression](http://arxiv.org/pdf/1512.03385v1.pdf)
 ##* Linear Model
 
-[FTRL: Follow the Regularizered Leader] (http://arxiv.org/pdf/1403.3465v3.pdf)
+[FTRL: Follow the Regularizered Leader] (http://arxiv.org/pdf/1403.3465v3.pdf),
 [Google's LR using FTRL](https://www.eecs.tufts.edu/~dsculley/papers/ad-click-prediction.pdf)
 
 [VL-BFGS: Vector-free LBFGS](http://papers.nips.cc/paper/5333-large-scale-l-bfgs-using-mapreduce.pdf)
