@@ -15,7 +15,7 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [Deep Compression](http://arxiv.org/pdf/1512.03385v1.pdf)
 
-[The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper is written 1998, it is still great to read the first two sections of the paper. 
+[The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper is written in 1998, it is still great to read the first two sections of the paper. 
 ##* Linear Model
 
 [FTRL: Follow the Regularizered Leader] (http://arxiv.org/pdf/1403.3465v3.pdf),
