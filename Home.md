@@ -1,7 +1,7 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
 ## * Deep Learning
-[Colah's Blog ](http://colah.github.io) The author has the way to explain the concept in a clear way. Specially, i like the way he described LSTM
+[Colah's Blog ](http://colah.github.io) The author has a way to explain neural network concepts via a clear way. Specially, i like the way he described LSTM
 
 [Baidu's DNN based speech recognition system ](http://arxiv.org/pdf/1512.02595v1.pdf)
 
