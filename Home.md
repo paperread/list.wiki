@@ -19,6 +19,12 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper is written in 1998, it is still great to read the first two sections of the paper today. 
 
+##* Compression of deep learning
+[Binary Connect] (http://arxiv.org/pdf/1511.00363v2.pdf) Binary weights
+
+[BinaryNet] (http://arxiv.org/pdf/1602.02830v2.pdf) Binary weights and activation
+
+[1-bit compression] (http://research.microsoft.com/pubs/230137/IS140694.PDF) good for dense data like speech but doubt for sparse data like text
 ##* Embedding
 [Glove in standford NLP](http://nlp.stanford.edu/pubs/glove.pdf)
 
