@@ -1,7 +1,7 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
 ## * Deep Learning
-[Colah's Blog ](http://colah.github.io) The author has a way to explain neural network concepts via a clear way. Specially, i like the way he described LSTM
+
 
 [Baidu's DNN based speech recognition system ](http://arxiv.org/pdf/1512.02595v1.pdf)
 
@@ -10,6 +10,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Clipping & Regularizer to alleviate gradient exploding & vanishing](http://jmlr.org/proceedings/papers/v28/pascanu13.pdf)
 
 [A good introduction of LSTM and its variants](http://arxiv.org/pdf/1503.04069v1.pdf)
+
+[Colah's Blog ](http://colah.github.io) The author has a way to explain neural network concepts via a clear way. Specially, i like the way he described LSTM
 
 [Batch Normalization](http://arxiv.org/pdf/1502.03167v3.pdf)
 
