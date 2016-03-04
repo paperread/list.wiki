@@ -3,7 +3,7 @@ Welcome to the ReadingGroup wiki! You can edit it.
 ## * Deep Learning
 
 
-[The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf)
+[The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) and [its Nature paper](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15b.pdf)
 
 [Baidu's DNN based speech recognition system ](http://arxiv.org/pdf/1512.02595v1.pdf)
 
