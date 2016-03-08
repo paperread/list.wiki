@@ -25,7 +25,9 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 ####* Framework comparison
 [By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
+
 [By Kent](https://github.com/zer0n/deepframeworks)
+
 [By Wiki](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software)
 
 ##* Compression of deep learning
