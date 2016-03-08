@@ -23,6 +23,9 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper is written in 1998, it is still great to read the first two sections of the paper today. 
 
+###* Framework comparison
+[By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
+
 ##* Compression of deep learning
 [Binary Connect] (http://arxiv.org/pdf/1511.00363v2.pdf) Binarize weights and quantize (hidden or raw) inputs to save multiplication.   
 
