@@ -1,6 +1,6 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
-## * Deep Learning
+## * Deep Learning General
 [Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf)
 
 [The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) and [its Nature paper](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15b.pdf)
@@ -23,8 +23,10 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper is written in 1998, it is still great to read the first two sections of the paper today. 
 
-###* Framework comparison
+####* Framework comparison
 [By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
+[By Kent](https://github.com/zer0n/deepframeworks)
+[By Wiki](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software)
 
 ##* Compression of deep learning
 [Binary Connect] (http://arxiv.org/pdf/1511.00363v2.pdf) Binarize weights and quantize (hidden or raw) inputs to save multiplication.   
