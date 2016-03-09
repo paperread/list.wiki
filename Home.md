@@ -1,7 +1,7 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
 ## * Deep Learning General
-[Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf),
+[Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf),[Google distributed RL paper](http://arxiv.org/abs/1507.04296),
 [The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) and [its Nature paper](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15b.pdf)
 
 [Google AlphaGo](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf), [FB Darkforest](http://arxiv.org/pdf/1511.06410v3.pdf)
