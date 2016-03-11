@@ -1,6 +1,8 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
 ## * Deep Learning General
+[NLP from scratch - deeptext model] http://jmlr.csail.mit.edu/papers/volume12/collobert11a/collobert11a.pdf
+
 [Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf),and the paper [Google distributed RL paper](http://arxiv.org/abs/1507.04296),
  [AI Go Introduction in Chinese](http://geek.csdn.net/news/detail/58910),[Google AlphaGo](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf), [FB Darkforest](http://arxiv.org/pdf/1511.06410v3.pdf)
 
