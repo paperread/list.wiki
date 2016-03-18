@@ -42,6 +42,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 ##* Embedding
 [Glove in standford NLP](http://nlp.stanford.edu/pubs/glove.pdf)
 
+[Large Target in LSTM](http://arxiv.org/abs/1412.2007)
+
 ##* Linear Model
 
 [FTRL: Follow the Regularizered Leader] (http://arxiv.org/pdf/1403.3465v3.pdf),
