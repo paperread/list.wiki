@@ -9,7 +9,6 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf)
 
-[Memory Network]()
 ## * Deep Learning General
 
 [Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf),and the paper [Google distributed RL paper](http://arxiv.org/abs/1507.04296),
