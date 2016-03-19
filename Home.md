@@ -34,7 +34,7 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper was written at 1998, it is still great to read the first two sections of the paper today. 
 
-####* Framework comparison
+####* Deep Learning Framework comparison
 [By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
 
 [By Kent](https://github.com/zer0n/deepframeworks)
