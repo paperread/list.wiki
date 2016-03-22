@@ -5,6 +5,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [The Sequence to Sequence Model](http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)
 
+[Attention Model](http://arxiv.org/pdf/1409.0473v3.pdf)
+
 [Conversation Model](http://arxiv.org/pdf/1506.05869v3.pdf)
 
 [Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf)
