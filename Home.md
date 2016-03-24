@@ -1,7 +1,6 @@
 Welcome to the ReadingGroup wiki! You can edit it. 
 
 ## * NLP with Deep Learning
-[NLP from scratch - deeptext model](http://jmlr.csail.mit.edu/papers/volume12/collobert11a/collobert11a.pdf)
 
 [The Sequence to Sequence Model](http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)
 
@@ -10,6 +9,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Conversation Model](http://arxiv.org/pdf/1506.05869v3.pdf)
 
 [Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf)
+
+[NLP from scratch - deeptext model](http://jmlr.csail.mit.edu/papers/volume12/collobert11a/collobert11a.pdf)
 
 ## * Deep Learning General
 
