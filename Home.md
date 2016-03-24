@@ -16,7 +16,7 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [AI Go Introduction in Chinese](http://geek.csdn.net/news/detail/58910),[Google AlphaGo](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf), [FB Darkforest](http://arxiv.org/pdf/1511.06410v3.pdf)
 
-[The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) and [its Nature paper](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15b.pdf) 
+[The Atari and RL paper](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) and [its Nature paper](https://www.cs.swarthmore.edu/~meeden/cs63/s15/nature15b.pdf), 
 [Google Atari RL Architecture] (http://www.iclr.cc/lib/exe/fetch.php?media=iclr2015:silver-iclr2015.pdf),and the paper [Google distributed RL paper](http://arxiv.org/abs/1507.04296),
 
 [Baidu's DNN based speech recognition system ](http://arxiv.org/pdf/1512.02595v1.pdf)
