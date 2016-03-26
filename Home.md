@@ -46,6 +46,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [CNTK Doc](http://research.microsoft.com/pubs/226641/CNTKBook-20160217..pdf)
 
+[TensorFlow](http://download.tensorflow.org/paper/whitepaper2015.pdf)
+
 ##* Compression of deep learning
 [Binary Connect] (http://arxiv.org/pdf/1511.00363v2.pdf) Binarize weights and quantize (hidden or raw) inputs to save multiplication.   
 
