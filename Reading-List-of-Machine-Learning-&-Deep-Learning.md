@@ -1,4 +1,4 @@
-Let's use this wiki to keep a reading list of interesting papers during our work. You can edit it 
+Let's use this wiki to keep a reading list of interesting papers. You can edit it 
 
 ## * NLP with Deep Learning
 
