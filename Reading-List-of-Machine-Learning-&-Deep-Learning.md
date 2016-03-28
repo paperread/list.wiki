@@ -1,4 +1,4 @@
-Welcome to the ReadingGroup wiki! We use this wiki to keep a reading list of interesting papers during our work. Anybody can edit this list. 
+Let's use this wiki to keep a reading list of interesting papers during our work. Anybody can edit this list. 
 
 ## * NLP with Deep Learning
 
