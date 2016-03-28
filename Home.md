@@ -54,6 +54,8 @@ Welcome to the ReadingGroup wiki! You can edit it.
 
 [TensorFlow](http://download.tensorflow.org/paper/whitepaper2015.pdf)
 
+[Caffee](http://tutorial.caffe.berkeleyvision.org/)
+
 ##* Compression of deep learning
 [Binary Connect] (http://arxiv.org/pdf/1511.00363v2.pdf) Binarize weights and quantize (hidden or raw) inputs to save multiplication.   
 
