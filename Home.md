@@ -6,7 +6,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Attention Model](http://arxiv.org/pdf/1409.0473v3.pdf) and [Conversation Model](http://arxiv.org/pdf/1506.05869v3.pdf)
 
-[Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf)
+[Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf) and [End-to-End Memory Network] (http://arxiv.org/pdf/1503.08895v5.pdf)
 
 [NN Models for NLP](http://arxiv.org/pdf/1510.00726v1.pdf)
 
