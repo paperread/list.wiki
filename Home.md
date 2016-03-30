@@ -39,7 +39,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [The original CNN paper](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf). Although this paper was written at 1998, it is still great to read the first two sections of the paper today. 
 
-[A list of deep learning papers, a little bit old](http://deeplearning.net/reading-list/)
+[A list of deep learning papers, a little bit old](http://deeplearning.net/reading-list/) and [some other list](https://github.com/Lab41/sunny-side-up/wiki/Learning-Resources-for-NLP,-Sentiment-Analysis,-and-Deep-Learning)
 
 [Bengio's Deep Learning book](http://www.deeplearningbook.org)
 
