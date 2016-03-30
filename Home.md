@@ -41,6 +41,8 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [A list of deep learning papers, a little bit old](http://deeplearning.net/reading-list/)
 
+[Bengio's Deep Learning book](http://www.deeplearningbook.org)
+
 ####* Deep Learning Framework comparison
 [By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
 
