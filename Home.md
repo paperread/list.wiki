@@ -43,7 +43,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Bengio's Deep Learning book](http://www.deeplearningbook.org)
 
-[A talk by Yann with introduction to Application](https://indico.cern.ch/event/510372/attachments/1245509/1840815/lecun-20160324-cern.pdf)
+[A DL talk with introduction to Application by Yann](https://indico.cern.ch/event/510372/attachments/1245509/1840815/lecun-20160324-cern.pdf) and [2015 NIPS DL tutorial](https://www.youtube.com/watch?v=hA2FJ5NjvOA)
 
 ####* Deep Learning Framework comparison
 [By Bartvm](https://gist.github.com/bartvm/69adf7aad100d58831b0)
