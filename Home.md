@@ -27,7 +27,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Clipping & Regularizer to alleviate gradient exploding & vanishing](http://jmlr.org/proceedings/papers/v28/pascanu13.pdf)
 
-[A good introduction of LSTM and its variants](http://arxiv.org/pdf/1503.04069v1.pdf)
+[A good introduction of LSTM and its variants](http://arxiv.org/pdf/1503.04069v1.pdf) and a good lecture(http://www.cs.toronto.edu/~tijmen/csc321/slides/lecture_slides_lec7.pdf)
 
 [Colah's Blog ](http://colah.github.io) The author has a way to explain neural network concepts via a clear way. Specially, i like the way he described LSTM
 
