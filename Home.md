@@ -25,6 +25,8 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [ImageNet 2015 winning solution, Deep Residual Learning](http://arxiv.org/pdf/1512.03385v1.pdf)
 
+[Deep Networks with Stochastic Depth](http://arxiv.org/pdf/1603.09382v2.pdf)
+
 [Clipping & Regularizer to alleviate gradient exploding & vanishing](http://jmlr.org/proceedings/papers/v28/pascanu13.pdf)
 
 [A good introduction of LSTM and its variants](http://arxiv.org/pdf/1503.04069v1.pdf) and a good lecture(http://www.cs.toronto.edu/~tijmen/csc321/slides/lecture_slides_lec7.pdf)
@@ -32,6 +34,8 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 [Colah's Blog ](http://colah.github.io) The author has a way to explain neural network concepts via a clear way. Specially, i like the way he described LSTM
 
 [Batch Normalization](http://arxiv.org/pdf/1502.03167v3.pdf)
+
+[Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks](http://arxiv.org/pdf/1602.07868.pdf)
 
 [Distributed Training with SSP by Xing's group](http://arxiv.org/pdf/1512.02728v1.pdf)
 
