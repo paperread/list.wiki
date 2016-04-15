@@ -2,6 +2,8 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 ## * NLP with Deep Learning
 
+[CS224D Deep learning for NLP] (http://cs224d.stanford.edu/syllabus.html)
+
 [The Sequence to Sequence Model](http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)
 
 [Attention Model](http://arxiv.org/pdf/1409.0473v3.pdf) and [Another one](http://www.aclweb.org/anthology/D15-1166) and [Conversation Model](http://arxiv.org/pdf/1506.05869v3.pdf)
