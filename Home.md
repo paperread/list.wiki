@@ -8,7 +8,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf) and [End-to-End Memory Network] (http://arxiv.org/pdf/1503.08895v5.pdf)
 
-[NN Models for NLP](http://arxiv.org/pdf/1510.00726v1.pdf)
+[NN Models for NLP](http://arxiv.org/pdf/1510.00726v1.pdf), [Big LM](http://arxiv.org/pdf/1602.02410v2.pdf)
 
 [NLP with Distributed Representation](http://arxiv.org/pdf/1511.07916v1.pdf)
 
