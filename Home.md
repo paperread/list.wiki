@@ -71,7 +71,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 ##* Embedding
 [Glove in standford NLP](http://nlp.stanford.edu/pubs/glove.pdf)
 
-[Large Target in LSTM](http://arxiv.org/abs/1412.2007)
+[Large Target in LSTM](http://arxiv.org/abs/1412.2007), [Importance Sampling](http://publications.idiap.ch/downloads/reports/2003/rr-03-35.pdf)
 
 ##* Linear Model
 
