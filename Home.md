@@ -8,7 +8,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Attention Model](http://arxiv.org/pdf/1409.0473v3.pdf) and [Another one](http://www.aclweb.org/anthology/D15-1166) and [Conversation Model](http://arxiv.org/pdf/1506.05869v3.pdf)
 
-[Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf) and [End-to-End Memory Network] (http://arxiv.org/pdf/1503.08895v5.pdf), [Dynamic Memory Network](http://arxiv.org/pdf/1506.07285v5.pdf)
+[Memory Network](http://arxiv.org/pdf/1410.3916v11.pdf) and [End-to-End Memory Network] (http://arxiv.org/pdf/1503.08895v5.pdf), [Dynamic Memory Network](http://arxiv.org/pdf/1506.07285v5.pdf),[DMN for Visual](http://arxiv.org/pdf/1603.01417v1.pdf)
 
 [NN Models for NLP](http://arxiv.org/pdf/1510.00726v1.pdf), [Big LM](http://arxiv.org/pdf/1602.02410v2.pdf)
 
