@@ -26,7 +26,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Context in Conversation](http://arxiv.org/pdf/1506.06714v1.pdf)
 
-[A Dialogue Dataset](http://arxiv.org/pdf/1506.08909v3.pdf)
+[A Dialogue Dataset](http://arxiv.org/pdf/1506.08909v3.pdf) and its [github](https://github.com/rkadlec/ubuntu-ranking-dataset-creator)
 
 ## * Deep Learning General
 
