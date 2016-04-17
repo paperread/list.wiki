@@ -20,6 +20,10 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Character-wise LM](http://arxiv.org/pdf/1508.06615v4.pdf), [Character-wise DL for Classification](http://arxiv.org/abs/1502.01710)
 
+[Dialogue Evaluation](http://arxiv.org/pdf/1603.08023v1.pdf)
+
+[Hierarchical Neural Network](http://arxiv.org/abs/1507.04808)
+
 
 ## * Deep Learning General
 
