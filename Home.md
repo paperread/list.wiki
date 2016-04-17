@@ -26,6 +26,8 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Context in Conversation](http://arxiv.org/pdf/1506.06714v1.pdf)
 
+[A Dialogue Dataset](http://arxiv.org/pdf/1506.08909v3.pdf)
+
 ## * Deep Learning General
 
 [AI Go Introduction in Chinese](http://geek.csdn.net/news/detail/58910),[Google AlphaGo](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf), [FB Darkforest](http://arxiv.org/pdf/1511.06410v3.pdf)
