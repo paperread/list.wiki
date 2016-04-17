@@ -18,7 +18,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 #### * Papers To be Read
 
-[Character-wise LM](http://arxiv.org/pdf/1508.06615v4.pdf)
+[Character-wise LM](http://arxiv.org/pdf/1508.06615v4.pdf), [Character-wise DL for Classification](http://arxiv.org/abs/1502.01710)
 
 
 ## * Deep Learning General
