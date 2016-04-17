@@ -24,6 +24,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [Hierarchical Neural Network](http://arxiv.org/abs/1507.04808)
 
+[Context in Conversation](http://arxiv.org/pdf/1506.06714v1.pdf)
 
 ## * Deep Learning General
 
