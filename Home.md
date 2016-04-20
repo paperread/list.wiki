@@ -16,7 +16,7 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [NLP from scratch - deeptext model](http://jmlr.csail.mit.edu/papers/volume12/collobert11a/collobert11a.pdf)
 
-#### * Papers To Read
+#### * Papers we are Reading
 
 [Character-wise LM](http://arxiv.org/pdf/1508.06615v4.pdf), [Character-wise DL for Classification](http://arxiv.org/abs/1502.01710)
 
