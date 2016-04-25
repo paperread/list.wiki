@@ -32,6 +32,12 @@ Let's use this wiki to keep a reading list of interesting papers. You can edit i
 
 [A Chatroom Dataset](http://arxiv.org/pdf/1506.08909v3.pdf) and its [github](https://github.com/rkadlec/ubuntu-ranking-dataset-creator)
 
+[Adam Optimization](http://arxiv.org/pdf/1412.6980v8.pdf)
+
+[Function Approximation with 2nd order optimization](http://jmlr.org/proceedings/papers/v32/sohl-dicksteinb14.pdf)
+
+[Powerball Method](http://arxiv.org/pdf/1603.07421v1.pdf)
+
 ## * Deep Learning General
 
 [AI Go Introduction in Chinese](http://geek.csdn.net/news/detail/58910),[Google AlphaGo](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf), [FB Darkforest](http://arxiv.org/pdf/1511.06410v3.pdf)
